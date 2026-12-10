@@ -15,7 +15,7 @@ export const prmRequestAfter = {
       </md-card-title-text>
     </md-card-title>
     <md-card-content class="jh-attention-card-content">
-    Please note that the MSE library Annex will close Tuesday, January 12th. Beginning Tuesday, January 19th, you can retrieve your request from the renovated Milton S. Eisenhower library.
+    The MSE Library Annex will close Tuesday, January 12th. Beginning Monday, January 25th, you can retrieve your request from the renovated Milton S. Eisenhower Library. Questions? Contact us at <a href="mailto:circmail@jhu.libanswers.com">circmail@jhu.libanswers.com</a>
     </md-card-content>
     </div>
   </md-card>
